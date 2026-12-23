@@ -3,6 +3,6 @@ import '09_extension_method.dart';
 
 void main() {
   var person = Person();
-  person.name = "Eko";
+  person.name = "Rouhy";
   person.sayGoodBye("Budi");
 }
