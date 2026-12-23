@@ -4,5 +4,6 @@ import '09_extension_method.dart';
 void main() {
   var person = Person();
   person.name = "Rouhy";
-  person.sayGoodBye("Budi");
+  person.address = "Alalak Utara";
+  person.country = "Indonesia";
 }

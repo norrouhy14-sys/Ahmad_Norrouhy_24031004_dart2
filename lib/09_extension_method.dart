@@ -1,7 +1,9 @@
 import '05_method.dart';
 
-extension GoodByeOnPerson on Person {
+extension SapaanOnPerson on Person {
   void sayGoodBye(String paramName) {
-    print('Good Bye $paramName, from $name');
+    print('Sampai jumpa $paramName, dari $name');
   }
+
+  String get alamatLengkap => '${address ?? "Alamat belum diisi"}, $country';
 }
